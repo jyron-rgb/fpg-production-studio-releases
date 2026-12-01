@@ -2,7 +2,9 @@
 
 [⬇ Windows PC — download installer (.exe)](https://github.com/jyron-rgb/fpg-production-studio-releases/releases/latest/download/FPG-Workspace-Windows-Installer.exe)
 
-[⬇ Mac (Apple silicon M1 or newer) — download (.dmg)](https://github.com/jyron-rgb/fpg-production-studio-releases/releases/latest/download/FPG-Workspace-Mac-Installer.dmg)
+[⬇ Mac (Intel and Apple silicon) — download installer (.dmg)](https://github.com/jyron-rgb/fpg-production-studio-releases/releases/latest/download/FPG-Workspace-Mac-Installer.dmg)
+
+The Mac download is one universal disk image. It runs on an Intel iMac and on Apple silicon (M1, M2, M3 or M4).
 
 ### Windows
 
